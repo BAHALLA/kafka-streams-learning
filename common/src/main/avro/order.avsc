@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "OrderAvro",
+  "namespace": "com.bahalla.common.avro",
+  "fields": [
+    {"name": "orderId", "type": "string"},
+    {"name": "customerId", "type": "string"},
+    {"name": "productId", "type": "string"},
+    {"name": "amount", "type": "double"},
+    {"name": "timestamp", "type": "long"},
+    {"name": "status", "type": ["null", "string"], "default": null}
+  ]
+}

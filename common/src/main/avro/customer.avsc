@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "CustomerAvro",
+  "namespace": "com.bahalla.common.avro",
+  "fields": [
+    {"name": "customerId", "type": "string"},
+    {"name": "name", "type": "string"},
+    {"name": "email", "type": "string"},
+    {"name": "tier", "type": "string"}
+  ]
+}

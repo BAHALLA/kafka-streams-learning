@@ -1,0 +1,276 @@
+# Kafka Streams Learning Project - .gitignore
+
+# ============================================
+# Maven
+# ============================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ============================================
+# Java
+# ============================================
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Java compilation
+hs_err_pid*
+replay_pid*
+
+# ============================================
+# Kafka Streams State Stores
+# ============================================
+/tmp/kafka-streams-state/
+/kafka-streams-state/
+*.checkpoint
+*.checkpoint.tmp
+.checkpoint
+.checkpoint.tmp
+
+# RocksDB files (state store backend)
+*.sst
+*.log
+MANIFEST-*
+CURRENT
+LOCK
+LOG
+LOG.old.*
+
+# ============================================
+# IDE - IntelliJ IDEA
+# ============================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# ============================================
+# IDE - Eclipse
+# ============================================
+.classpath
+.project
+.settings/
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# ============================================
+# IDE - VS Code
+# ============================================
+.vscode/
+*.code-workspace
+.history/
+
+# ============================================
+# IDE - NetBeans
+# ============================================
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ============================================
+# Operating System
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/
+*.log.*
+log/
+kafka-logs/
+zookeeper/
+
+# ============================================
+# Testing
+# ============================================
+*.test
+test-output/
+.pytest_cache/
+*.cover
+.coverage
+coverage/
+htmlcov/
+
+# ============================================
+# Docker
+# ============================================
+.dockerignore
+docker-compose.override.yml
+*.env.local
+
+# ============================================
+# Kafka Related
+# ============================================
+# Kafka data directories
+kafka-data/
+zookeeper-data/
+connect-data/
+
+# Kafka logs
+kafka.log
+server.log
+controller.log
+
+# Schema Registry
+schema-registry-data/
+
+# ============================================
+# Security & Sensitive Files
+# ============================================
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.truststore
+secrets/
+credentials/
+.env.production
+.env.local
+
+# ============================================
+# Application Specific
+# ============================================
+# Custom state directories
+/state/
+/data/
+/checkpoints/
+
+# Application logs
+application*.log
+sales-aggregation*.log
+
+# Temporary files
+scratch/
+temp/
+tmp/
+
+# ============================================
+# Build Tools
+# ============================================
+# Gradle
+.gradle
+build/
+!gradle-wrapper.jar
+
+# SBT
+.sbt
+project/target/
+project/project/
+.bsp/
+
+# ============================================
+# Documentation
+# ============================================
+# Ignore generated docs (keep source docs)
+site/
+docs/_build/
+docs/.doctrees/
+
+# ============================================
+# Backup & Archive
+# ============================================
+*.backup
+*.old
+*.orig
+*.save
+*.bak
+backup/
+archives/
+
+# ============================================
+# Performance & Profiling
+# ============================================
+*.hprof
+*.prof
+*.gc
+jmeter.log
+perfdata/
+
+# ============================================
+# Package Managers
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# Miscellaneous
+# ============================================
+*.swp
+*.swo
+*~
+.cache/
+.temp/
+*.tmp
